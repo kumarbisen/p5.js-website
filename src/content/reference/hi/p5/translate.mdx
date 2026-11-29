@@ -15,8 +15,7 @@ description: >
    <p>कॉल करने का दूसरा तरीका <code>translate()</code> अनुवाद की मात्रा निर्धारित करने के लिए <a href="/reference/p5/p5.Vector">p5.Vector</a> ऑब्जेक्ट का उपयोग करता है। उदाहरण के लिए, <code>translate(myVector)</code> को कॉल करने पर x-, y- के साथ अनुवाद करने की मात्रा निर्धारित करने के लिए <code>myVector</code> के x-, y- और z-घटकों का उपयोग किया जाता है। और z-अक्ष। ऐसा करना <code>translate(myVector.x, myVector.y, myVector.z)</code> को कॉल करने के समान है।</p> <p>डिफ़ॉल्ट रूप से, परिवर्तन जमा होते हैं। उदाहरण के लिए, <code>translate(10, 0)</code> को दो बार कॉल करने का प्रभाव <code>translate(20, 0)</code> को एक बार कॉल करने जैसा ही होता है। <a
    href='/reference/p5/push'>push()</a> और <a href='/reference/p5/pop'>pop()</a> फ़ंक्शंस का उपयोग अलग-अलग ड्राइंग समूहों के भीतर परिवर्तनों को अलग करने के लिए किया जा सकता है। .</p>
 
-   <p>ध्यान दें: ट्रांसफ़ॉर्मेशन ड्रॉ लूप की शुरुआत में रीसेट किए जाते हैं। <a के अंदर <code>translate(10, 0)</code> को कॉल करना
-   href='/reference/p5/draw'>draw()</a> फ़ंक्शन के कारण आकृतियाँ लगातार हिलती नहीं रहेंगी।</p>
+   <p>ध्यान दें: ट्रांसफ़ॉर्मेशन ड्रॉ लूप की शुरुआत में रीसेट किए जाते हैं। <a href='/reference/p5/draw'>draw()</a> फ़ंक्शन के अंदर <code>translate(10, 0)</code> को कॉल करने से आकृतियाँ लगातार नहीं हिलेंगी।</p>
 line: 1224
 isConstructor: false
 itemtype: method
